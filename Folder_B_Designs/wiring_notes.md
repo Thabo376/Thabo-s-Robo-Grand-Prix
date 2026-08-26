@@ -19,3 +19,11 @@
 - Batteries (7.4V or 2x 18650) -> L298N 12V input
 - L298N 5V output powers Arduino if needed
 - Common GND important
+
+EMERGENCY STOP & POWER:
+- Main ON/OFF Toggle Switch connected to battery positive before L298N
+- E-Stop: Red push button cuts battery GND - instantly cuts power
+- Location: Top of chassis, easily accessible - annotated in photos
+- Size: 25cm x 20cm (within 50x50 limit)
+- Weight: 1.2kg (under 5kg limit)
+- Control: Fully Autonomous, no remote/WiFi
