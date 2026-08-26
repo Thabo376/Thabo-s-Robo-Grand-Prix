@@ -20,7 +20,7 @@
 - L298N 5V output powers Arduino if needed
 - Common GND important
 
-EMERGENCY STOP & POWER:
+## EMERGENCY STOP & POWER:
 - Main ON/OFF Toggle Switch connected to battery positive before L298N
 - E-Stop: Red push button cuts battery GND - instantly cuts power
 - Location: Top of chassis, easily accessible - annotated in photos
