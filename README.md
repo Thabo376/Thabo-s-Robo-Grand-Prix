@@ -1,35 +1,31 @@
-# Thabo's Robo Grand Prix - 4WD Smart Robot
+# Robo Grand Prix - Thabo's Line Follower with Obstacle Avoidance
 
-**Builder:** Thabo | Namakgale, Limpopo
-**Category:** Line Follower + Obstacle Avoidance
+## Team
+- Thabo - Namakgale, Limpopo
 
-## What My Robot Does
-4-wheel drive robot that follows a black line AND uses ultrasonic sensor on servo to see obstacles and avoid them.
-
-## Folders
-- **Folder_A_Source_Code/**: Arduino code (line follow + ultrasonic avoid)
-- **Folder_B_Designs/**: Wiring diagram, chassis photos, CAD
-- **Folder_C_Documentation/**: Parts list, build log, test videos
-
-## My Components (Real)
-- Arduino Uno R3
-- Ultrasonic Sensor HC-SR04
-- Servo Motor SG90 (for ultrasonic head)
-- 2x IR Line Sensors (or 3-5 if you have)
-- L298N or L293D Motor Driver (for 4 motors)
-- 4x DC Gear Motors + 4 Wheels (4WD chassis)
-- Batteries (18650 or 9V pack + battery holder)
-- Jumper Wires, Chassis, Screws
+## Project Description
+Arduino robot using 4x DC motors + L298N, ultrasonic sensor on servo for obstacle avoidance, 2x IR sensors for line following.
 
 ## How It Works
-1. IR sensors keep robot on line
-2. Ultrasonic on servo scans ahead
-3. If obstacle < 15cm, servo looks left/right, chooses clear path
-4. 4 motors give power to climb/turn fast
+1. Follows black line using IR sensors A0 & A1
+2. If obstacle <18cm, stops, scans left (160°) and right (20°) with servo
+3. Turns to clearer side and continues line following
 
-## Build Progress - 26 Aug 2026
-- Day 1: GitHub repo structure done (3 folders)
-- Next: Wire motors to driver, test line sensors
+## Parts List
+- Arduino Uno
+- 4x DC Motors + chassis
+- L298N Motor Driver
+- HC-SR04 Ultrasonic + SG90 Servo
+- 2x IR Line Sensors
+- 7.4V Battery
 
-## Goal for Grand Prix
-Fastest clean lap without hitting obstacles.
+## Folders
+- Folder_A_Source_Code: line_follower_obstacle_avoid.ino
+- Folder_B_Designs: wiring_notes.md
+- Folder_C_Documentation: build_log.md
+
+## Video Demo
+[To be added on competition day]
+
+## Wiring Diagram
+See Folder_B_Designs/wiring_notes.md
